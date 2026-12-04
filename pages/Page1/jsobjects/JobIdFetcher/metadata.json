@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "6b1197458f1027858815bfca_867eaf06-3981-4aaa-88e7-70a419348868",
+  "id": "Page1_JobIdFetcher",
+  "unpublishedCollection": {
+    "name": "JobIdFetcher",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

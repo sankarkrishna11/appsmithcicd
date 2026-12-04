@@ -1,0 +1,8 @@
+{
+  "ref": "main",
+  "inputs": {
+    "service_name": "{{ serviceInput.text }}",
+    "environment": "{{ envSelect.selectedOptionValue }}",
+    "dry_run": "{{ String(dryrunnamelocal.isSwitchedOn) }}"
+  }
+}

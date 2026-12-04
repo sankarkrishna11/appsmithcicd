@@ -50,7 +50,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 32,
   "serverSideFiltering": false,
-  "sourceData": "[\n\n  {\n    \"name\": \"test\",\n    \"code\": \"production\"\n  },\n  {\n    \"name\": \"stage\",\n    \"code\": \"staging\"\n  }\n]",
+  "sourceData": "[\n\n  {\n    \"name\": \"PRODE\",\n    \"code\": \"production\"\n  },\n  {\n    \"name\": \"DEVE\",\n    \"code\": \"staging\"\n  }\n]",
   "topRow": 14,
   "type": "SELECT_WIDGET",
   "version": 1,
